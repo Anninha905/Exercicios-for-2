@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="ex01/ex01.csproj" />
+  <Project Path="ex02/ex02.csproj" />
+  <Project Path="ex03/ex03.csproj" />
+  <Project Path="ex04/ex04.csproj" />
+  <Project Path="ex05/ex05.csproj" />
+  <Project Path="ex06/ex06.csproj" />
+  <Project Path="ex07/ex07.csproj" />
+  <Project Path="ex08/ex08.csproj" />
+  <Project Path="ex09/ex09.csproj" />
+  <Project Path="ex10/ex10.csproj" />
+</Solution>
